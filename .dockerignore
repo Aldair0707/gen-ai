@@ -1,0 +1,13 @@
+pytorch/
+tensorflow/
+
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+.git/
+.venv/
+venv/
+
+ae/reconocimiento-mejorado/

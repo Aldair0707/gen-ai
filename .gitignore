@@ -1,0 +1,6 @@
+pytorch/
+__pycache__/
+*.pyc
+.env
+
+tensorflow/

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ae3-2-3-sigmoid-pytorch
+    env: docker
+    plan: free
+    autoDeploy: true
